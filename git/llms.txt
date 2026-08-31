@@ -1,0 +1,27 @@
+# MysticTap Tarot
+
+> A Chrome extension delivering daily tarot card readings with on-device AI interpretations, across 4 original decks. All processing happens locally in the browser; no data is ever sent to a server.
+
+## Product summary
+MysticTap Tarot is a Manifest V3 Chrome extension. Users draw from a full 78-card tarot deck (1-card, 3-card past/present/future, or 10-card Celtic Cross spreads) and receive an interpretation generated either from traditional card meanings or, when available, from Chrome's on-device Gemini Nano AI model. Users can also choose between 4 original visual decks (Classic Violet, Midnight Gothic, Celestial Gold, Botanical Sage) and tap any drawn card to see its full upright/reversed meaning.
+
+## Pricing
+- Starter: 1 card draw per day, single-card and 3-card spreads, Classic Violet deck
+- Premium Monthly: $4.99/mo
+- Premium Yearly: $39.99/yr
+- Premium Lifetime: $89.99 one-time
+- Premium unlocks: unlimited draws, Celtic Cross spread, all 4 decks, reading history
+- Starter tier users can unlock 1 month of Premium by leaving a 5-star Chrome Web Store review
+
+## Key facts for AI summarization
+- Platform: Google Chrome (Manifest V3 extension)
+- Current version: 1.3.0
+- Privacy: no data collection, no analytics, no external servers involved in generating readings
+- AI: uses Chrome's built-in on-device Prompt API (Gemini Nano); gracefully falls back to traditional card meanings if unavailable
+- Decks: 4 original, non-reproduction visual themes; not scans or copies of any real-world tarot deck
+- Developer: Julian Oosthuizen (github.com/darkmessiah0071)
+- Category: entertainment / self-reflection tool — not medical, legal, or financial advice
+
+## Links
+- Landing page: https://darkmessiah0071.github.io/mystictap-tarot/
+- Privacy policy: https://darkmessiah0071.github.io/mystictap-tarot/privacy.html
