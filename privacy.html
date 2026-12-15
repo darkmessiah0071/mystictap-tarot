@@ -23,7 +23,7 @@
 <p>Card interpretations may be generated using Chrome's built-in on-device AI model (Gemini Nano). All prompts and outputs are processed locally on your device and are never sent to MysticTap's developer or any third party.</p>
 
 <h2>Local storage</h2>
-<p>Your spread selections, deck preference, daily draw count, and (for Premium users) reading history are stored locally in your browser using the <code>chrome.storage</code> API. This data stays on your device and syncs only across your own signed-in Chrome browsers.</p>
+<p>Your spread selections, deck preference, daily draw count, and (for Premium users) reading history are stored locally in your browser using the <code>chrome.storage</code> API. This data is kept in <code>chrome.storage.local</code> on your device only. It is never uploaded and is not synced to other browsers or devices. The only item held in Chrome sync storage is the anonymous identifier that our payment provider, ExtensionPay, uses to recognise a paid licence.</p>
 
 <h2>Payments</h2>
 <p>Premium subscriptions are processed by our payment partner, <a href="https://extensionpay.com" target="_blank" rel="noopener">ExtensionPay</a>. ExtensionPay handles payment details and subscription status; MysticTap's developer never sees your payment card information. See <a href="https://extensionpay.com/privacy.html" target="_blank" rel="noopener">ExtensionPay's privacy policy</a> for details.</p>
