@@ -6,7 +6,7 @@
 MysticTap Tarot is a Manifest V3 Chrome extension. Users draw from a full 78-card tarot deck (1-card, 3-card past/present/future, or 10-card Celtic Cross spreads) and receive an interpretation generated either from traditional card meanings or, when available, from Chrome's on-device Gemini Nano AI model. Users can also choose between 4 original visual decks (Classic Violet, Midnight Gothic, Celestial Gold, Botanical Sage) and tap any drawn card to see its full upright/reversed meaning.
 
 ## Pricing
-- Starter: 1 card draw per day, single-card and 3-card spreads, Classic Violet deck
+- Basic: 1 card draw per day, single-card and 3-card spreads, Classic Violet deck
 - Premium Monthly: $4.99/mo
 - Premium Yearly: $39.99/yr
 - Premium Lifetime: $89.99 one-time
